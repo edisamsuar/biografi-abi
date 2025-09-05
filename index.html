@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biografi Pimpinan - Dayah Madinatuddiniyah Babussalam</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        
+        :root {
+            --primary-color: #1a5d1a;
+            --secondary-color: #f9a826;
+            --accent-color: #0c4b0c;
+            --light-color: #f5f5f5;
+            --dark-color: #333;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family:'Times New Roman', Times, serif
+        }
+        
+        body {
+            background-color: var(--light-color);
+            color: var(--dark-color);
+            line-height: 1.6;
+        }
+        
+      
+        
+        .logo-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        
+        /* .logo {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background-color: white;
+            padding: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        } */
+        
+        .header-content h1 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .header-content p {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .profile-section {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            margin-bottom: 3rem;
+            overflow: hidden;
+        }
+        
+        .profile-header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        
+        @media (min-width: 768px) {
+            .profile-header {
+                flex-direction: row;
+                align-items: flex-start;
+                text-align: left;
+            }
+        }
+        
+        .profile-image {
+            flex-shrink: 0;
+            margin: 0 1.5rem 1rem 0;
+            opacity: 0;
+            transform: translateX(-100px);
+        }
+        
+        .profile-image img {
+            width: 250px;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border: 5px solid var(--primary-color);
+            shape-outside: circle();
+            shape-margin: 1rem;
+            float: left;
+        }
+        
+        .profile-title {
+            flex: 1;
+        }
+        
+        .profile-title h2 {
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+            font-size: 1.8rem;
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 0.5rem;
+            display: inline-block;
+        }
+        
+        .profile-info {
+            clear: both;
+        }
+        
+        .profile-info p {
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+        
+        .social-media {
+            margin-top: 2rem;
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+        }
+        
+        .social-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.5rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .social-icon:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+            background: linear-gradient(135deg, var(--secondary-color), #e68900);
+        }
+        
+        .dayah-info {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+        
+        .dayah-info h2 {
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+        
+        .dayah-info p {
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+        
+        footer {
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        /* Animasi keyframes */
+        @keyframes slideIn {
+            0% {
+                opacity: 0;
+                transform: translateX(-100px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        .animate-slide {
+            animation: slideIn 1.5s ease forwards;
+        }
+        
+        /* Responsivitas */
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 1.5rem;
+            }
+            
+            .profile-header {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .profile-image {
+                margin: 0 0 1.5rem 0;
+                float: none;
+            }
+            
+            .profile-image img {
+                float: none;
+                width: 200px;
+            }
+            
+            .profile-title h2 {
+                font-size: 1.5rem;
+            }
+            
+            .social-icon {
+                width: 40px;
+                height: 40px;
+                font-size: 1.2rem;
+            }
+        }
+        
+
+        /* Header Styles */
+        header {
+            background: linear-gradient(to right, #0d5e37, #1a7d4e);
+            color: white;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            position: relative;
+            z-index: 100;
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo {
+            height: 60px;
+            margin-right: 15px;
+        }
+        
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .logo-text h1 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            line-height: 1.2;
+        }
+        
+        .logo-text p {
+            font-size: 0.8rem;
+            opacity: 0.9;
+        }
+        
+        /* Navigation */
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 5px;
+            position: relative;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 10px 12px;
+            display: block;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+            border-radius: 4px;
+        }
+        
+        nav ul li a:hover {
+            color: #ffd700;
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #ffd700;
+            transition: width 0.3s ease;
+        }
+        
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+        
+        .cta-button {
+            background-color: #ffd700;
+            color: #0d5e37 !important;
+            font-weight: 600 !important;
+            border-radius: 50px;
+            padding: 10px 20px !important;
+            margin-left: 10px;
+        }
+        
+        .cta-button:hover {
+            background-color: #fff;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            font-size: 1.5rem;
+        }
+        
+        /* Slideshow */
+        .slideshow-container {
+            position: relative;
+            height: 500px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .slide {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 1.5s ease;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .slide.active {
+            opacity: 1;
+        }
+        
+        .slide-overlay {
+            background: rgba(0, 0, 0, 0.6);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            border-radius: 10px;
+            max-width: 80%;
+            backdrop-filter: blur(5px);
+        }
+        
+        .slide-overlay h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+        
+        .slide-overlay p {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            max-width: 700px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: #1a7d4e;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        
+        .btn:hover {
+            background-color: #ffd700;
+            color: #333;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* Islamic Pattern */
+        .islamic-pattern {
+            height: 20px;
+            background-image: 
+                repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(255, 215, 0, 0.3) 10px, rgba(255, 215, 0, 0.3) 20px),
+                repeating-linear-gradient(-45deg, transparent, transparent 10px, rgba(13, 94, 55, 0.3) 10px, rgba(13, 94, 55, 0.3) 20px);
+        }
+        
+        /* Content */
+        .content {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+        
+        .content h2 {
+            color: #1a7d4e;
+            font-size: 2rem;
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .content h2::after {
+            content: '';
+            position: absolute;
+            width: 50%;
+            height: 3px;
+            background: linear-gradient(to right, transparent, #1a7d4e, transparent);
+            bottom: -10px;
+            left: 25%;
+        }
+        
+        .content p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* Responsive Styles */
+        @media screen and (max-width: 1100px) {
+            nav ul li a {
+                padding: 10px 8px;
+                font-size: 0.85rem;
+            }
+        }
+        
+        @media screen and (max-width: 900px) {
+            nav ul {
+                position: fixed;
+                top: 90px;
+                left: -100%;
+                background: linear-gradient(to right, #0d5e37, #1a7d4e);
+                width: 100%;
+                height: calc(100vh - 90px);
+                flex-direction: column;
+                align-items: center;
+                justify-content: flex-start;
+                padding-top: 40px;
+                transition: left 0.3s ease;
+                z-index: 99;
+                overflow-y: auto;
+            }
+            
+            nav ul li {
+                margin: 12px 0;
+                width: 100%;
+                text-align: center;
+            }
+            
+            nav ul li a {
+                font-size: 1.1rem;
+                padding: 15px;
+                margin: 0 20px;
+                border-radius: 5px;
+            }
+            
+            .cta-button {
+                margin-top: 20px;
+                margin-left: 0;
+            }
+            
+            nav ul.active {
+                left: 0;
+            }
+            
+            .hamburger {
+                display: block;
+            }
+            
+            .slide-overlay h2 {
+                font-size: 2rem;
+            }
+            
+            .slide-overlay p {
+                font-size: 1rem;
+            }
+            
+            .logo-text h1 {
+                font-size: 1.2rem;
+            }
+        }
+        
+        @media screen and (max-width: 600px) {
+            header {
+                padding: 15px 4%;
+            }
+            
+            .logo {
+                height: 50px;
+            }
+            
+            .slideshow-container {
+                height: 400px;
+            }
+            
+            .slide-overlay {
+                padding: 20px;
+            }
+            
+            .slide-overlay h2 {
+                font-size: 1.6rem;
+            }
+            
+            .btn {
+                padding: 10px 20px;
+            }
+            
+            .content h2 {
+                font-size: 1.6rem;
+            }
+            
+            .content p {
+                font-size: 1rem;
+            }
+            
+            .logo-text h1 {
+                font-size: 1rem;
+            }
+            
+            .logo-text p {
+                font-size: 0.7rem;
+            }
+        }
+    </style>
+</head>
+<body>
+  <header>
+        <div class="logo-container">
+            <img src="https://madinatuddiniyahbabussalam.dayah.id/media/2021.09/logo-dyah21.png" alt="Logo Dayah Madinatuddiniyah Babussalam" class="logo">
+            <div class="logo-text">
+                <h1>Dayah Madinatuddiniyah Babussalam</h1>
+                <p>مدينة الدينية باب السلام</p>
+            </div>
+        </div>
+        
+        <nav>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul id="nav-menu">
+                <li><a href="https://madinatuddiniyahbabussalam.dayah.id"><i class="fas fa-home"></i> Beranda</a></li>
+                <li><a href="#"><i class="fas fa-info-circle"></i> Tentang</a></li>
+                <li><a href="#"><i class="fas fa-file-alt"></i> Syarat Pendaftaran</a></li>
+                <li><a href="#"><i class="fas fa-eye"></i> Visi & Misi</a></li>
+                <li><a href="#"><i class="fas fa-images"></i> Galeri</a></li>
+                <li><a href="#"><i class="fas fa-sitemap"></i> Organisasi</a></li>
+                <li><a href="#"><i class="fas fa-phone"></i> Kontak</a></li>
+                <li><a href="#" class="cta-button"><i class="fas fa-user-plus"></i> Daftar Sekarang</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <div class="container">
+        <section class="profile-section">
+            <div class="profile-header">
+                <div class="profile-image" id="animated-image">
+                    <img src="https://madinatuddiniyahbabussalam.dayah.id/media/2025.09/foto_abi001_removebg1.png" alt="Foto Abi Ismail Hasbi, S.Sy, M.Pd.">
+                </div>
+                <div class="profile-title">
+                    <h2>Abi Ismail Hasbi, S.Sy, M.Pd.</h2>
+                    <p>Pimpinan Dayah Madinatuddiniyah Babussalam</p>
+                </div>
+            </div>
+            
+            <div class="profile-info">
+                <p>Abi Ismail Hasbi, S.Sy, M.Pd. adalah seorang pemimpin yang berdedikasi tinggi dalam dunia pendidikan Islam khususnya di lingkungan Dayah.</p>
+                
+                <p>Dengan latar belakang pendidikan Syariah dan Magister Pendidikan, beliau memiliki visi untuk mencetak generasi Qur'ani yang berakhlak mulia dan berkontribusi positif bagi masyarakat. Pengalaman panjangnya dalam mengelola pendidikan Islam telah membentuk Dayah Madinatuddiniyah Babussalam menjadi lembaga yang semakin berkembang dan diminati.</p>
+                
+                <p>Di bawah kepemimpinan beliau, Dayah Madinatuddiniyah Babussalam terus berkembang menjadi lembaga pendidikan yang modern namun tetap mempertahankan nilai-nilai tradisi keislaman yang kuat. Berbagai program unggulan telah diluncurkan, termasuk program tahfiz, pengajaran bahasa Arab, dan pengembangan keterampilan santri.</p>
+                
+             
+                <p>Prinsip kepemimpinannya adalah mengutamakan keteladanan, keikhlasan, dan profesionalisme. Dengan kombinasi ilmu agama dan pendidikan modern, beliau berhasil menciptakan sistem pendidikan yang holistik dan relevan dengan tantangan zaman.</p>
+            
+            </div>
+            
+            <div class="social-media">
+                <a href="https://www.youtube.com/@abipondokbaru" class="social-icon"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.instagram.com/abi.pondok" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="https://web.facebook.com/profile.php?id=61580174120737" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://vt.tiktok.com/ZSAveE8r8/" class="social-icon"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </section>
+        
+      
+    </div>
+    
+    <footer>
+        <p>&copy; 2025 Dayah Madinatuddiniyah Babussalam - All Rights Reserved</p>
+    </footer>
+
+    <script>
+        // JavaScript untuk mengaktifkan animasi saat di-scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            const imageElement = document.getElementById('animated-image');
+            
+            // Fungsi untuk memeriksa apakah elemen sudah dalam viewport
+            function isInViewport(element) {
+                const rect = element.getBoundingClientRect();
+                return (
+                    rect.top >= 0 &&
+                    rect.left >= 0 &&
+                    rect.bottom <= (window.innerHeight || document.documentElement.clientHeight) &&
+                    rect.right <= (window.innerWidth || document.documentElement.clientWidth)
+                );
+            }
+            
+            // Fungsi untuk menangani event scroll
+            function handleScroll() {
+                if (isInViewport(imageElement)) {
+                    imageElement.classList.add('animate-slide');
+                    window.removeEventListener('scroll', handleScroll);
+                }
+            }
+            
+            // Tambahkan event listener untuk scroll
+            window.addEventListener('scroll', handleScroll);
+            
+            // Jalankan sekali saat halaman dimuat untuk memeriksa apakah elemen sudah terlihat
+            handleScroll();
+        });
+
+        
+        // Hamburger Menu Toggle
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+        
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            
+            // Mengubah ikon saat menu aktif
+            const icon = hamburger.querySelector('i');
+            if (navMenu.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+        
+        // Slideshow Functionality
+        const slides = document.querySelectorAll('.slide');
+        let currentSlide = 0;
+        
+        function showSlide(n) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            currentSlide = (n + slides.length) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }
+        
+        function nextSlide() {
+            showSlide(currentSlide + 1);
+        }
+        
+        // Auto advance slides every 5 seconds
+        setInterval(nextSlide, 5000);
+        
+        // Close menu when clicking outside on mobile
+        document.addEventListener('click', (e) => {
+            if (navMenu.classList.contains('active') && 
+                !e.target.closest('#nav-menu') && 
+                !e.target.closest('#hamburger')) {
+                navMenu.classList.remove('active');
+                const icon = hamburger.querySelector('i');
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+    </script>
+</body>
+</html>
